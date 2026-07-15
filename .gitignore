@@ -1,0 +1,48 @@
+# CMake Build Artifacts
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+CMakeCompilerId*
+Makefile
+cmake_install.cmake
+Testing/
+*.dir/
+*.pdb
+*.exe
+*.a
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+*.ilk
+*.lib
+Debug/
+Release/
+
+# IDE and OS files
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.user
+*.userosscache
+*.sln
+*.vcxproj
+*.filters
+
+# Generated storage data and runtime metadata
+data/
+metadata/*.json
+
+# Logs
+*.log
+logs/
+
+# Benchmark outputs and temporary files
+*.tmp
+*.csv
+test_dbg.txt
